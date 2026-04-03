@@ -1,2 +1,2 @@
 # avgs-
-An Advanced and Lightweight YOLOv11 Framework for Cotton Weed Identification.
+AVGS-YOLO: An Advanced Lightweight YOLOv11 Framework for Cotton Weed Recognition. This repository contains the official implementation of AVGS-YOLO, a deep learning model specifically designed for real-time detection of cotton weeds. Based on the latest YOLOv11 architecture, AVGS-YOLO achieves an excellent balance between detection accuracy and computational efficiency through integrated optimization modules. It is specially tailored for deployment on resource-constrained edge devices in modern precision agriculture.
